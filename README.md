@@ -1,0 +1,2 @@
+# aura-full-webpage
+AURA is a high-end interactive landing page concept built around the Koenigsegg Agera RS. It transforms a traditional website into a cinematic digital showroom using real-time 3D and refined motion systems.  Features include a live 3D configurator with dynamic pricing, environment switching, camera transitions, animated performance stats, and premium micro-interactions designed to feel tactile and responsive.  Built with Three.js and GSAP, the project demonstrates how modern web technology can elevate storytelling for luxury and high-value brands.
